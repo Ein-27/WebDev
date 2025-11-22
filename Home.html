@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Top Dashboard</title>
+  <link rel="stylesheet" href="dashboard.css"> 
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+  <style>
+    body{
+      font-family: Georgia;
+      background-color: #F7F4E3;
+    }
+    
+    .col {
+      max-width: 290px;
+      max-height: 270px;
+      min-width: 290px;
+      min-height: 270px;
+    }
+
+    .card {
+      background-color: #CDC6B6;
+    }
+
+    a {
+      text-decoration: none;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="dashboard">
+    <h2>Logo</h2>
+    <div class="dash_options">
+      <a href="Home.html">Home</a>
+      <a href="Planner.html">Meal Planner</a>
+      <a href="Search.html">Search for Meals</a>
+    </div>
+    <ul class="dropdown">
+      <li>
+        <a>Username</a>
+        <ul class="content">
+          <li><a href="">Change Username</a></li>
+          <li><a href="">Delete Account</a></li>
+          <li><a href="Welcome.html">Logout</a></li>
+        </ul>
+      </li>
+    </ul>
+  </div>
+  <br>
+  <br>
+  <br>
+  <br>
+  <h2 style="text-align: center;">Recommended Meal for Today</h2><br>
+
+  <div class="card mb-3" style="max-width: 600px; max-height: 200px; margin: auto; overflow: hidden;">
+  <div class="row g-0">
+    <div class="col-md-4">
+      <img src="E:\Programming\Websites\WebDev\placeholder1.png" class="img-fluid rounded-start" alt="...">
+    </div>
+    <div class="col-md-8">
+      <div class="card-body">
+        <h5 class="card-title">Food</h5>
+        <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+        <button type="button" class="btn btn-info">See more</button>
+      </div>
+    </div>
+  </div>
+</div>
+<br>
+
+<h3 style="margin-left: 20px;">Recommended Recipes for you</h3>
+
+<div class="row row-cols-1 row-cols-md-5 g-5" style="max-width: 1550px;">
+
+  <div class="col" style="margin-left: 60px;">
+    <a href="foodTemplate.html">
+    <div class="card h-100">
+      <img src="E:\Programming\Websites\WebDev\Placeholder2.jfif" width="240" height="120" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Food</h5>
+        <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut.</p>
+      </div>
+    </div>
+  </a>
+  </div>
+
+  <div class="col">
+    <a href="foodTemplate.html">
+    <div class="card h-100">
+      <img src="E:\Programming\Websites\WebDev\Placeholder2.jfif" width="240" height="120" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Food</h5>
+        <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut.</p>
+      </div>
+    </div>
+  </a>
+  </div>
+
+  <div class="col">
+    <a href="foodTemplate.html">
+    <div class="card h-100">
+      <img src="E:\Programming\Websites\WebDev\Placeholder2.jfif" width="240" height="120" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Food</h5>
+        <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut.</p>
+      </div>
+    </div>
+  </a>
+  </div>
+
+  <div class="col">
+    <a href="foodTemplate.html">
+    <div class="card h-100">
+      <img src="E:\Programming\Websites\WebDev\Placeholder2.jfif" width="240" height="120" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Food</h5>
+        <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut.</p>
+      </div>
+    </div>
+  </a>
+  </div>
+
+  <div class="col">
+    <a href="foodTemplate.html">
+    <div class="card h-100">
+      <img src="E:\Programming\Websites\WebDev\Placeholder2.jfif" width="240" height="120" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Food</h5>
+        <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut.</p>
+      </div>
+    </div>
+  </a>
+  </div>
+</div>
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

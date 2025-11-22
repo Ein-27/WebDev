@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Top Dashboard</title>
+  <link rel="stylesheet" href="dashboard.css"> 
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+  <style>
+
+    body {
+      font-family:Georgia;
+      background-color: #F7F4E3;
+    }
+
+    .list-group-item{
+      background-color: #CDC6B6;
+    }
+
+    .card {
+      background-color: #CDC6B6;
+    }
+
+    p {
+      font-size: large;
+    }
+
+    .start {
+      font-size: larger;
+      text-indent: 2em;
+    }
+
+    .image1{
+        border: solid black 1px;
+        position: absolute;
+        width: 600px;
+        height: 400px;
+        top: 100px;
+        left: 900px;
+    }
+
+    .image2{
+        border: solid black 1px;
+        position: absolute;
+        width: 600px;
+        height: 400px;
+        top: 1800px;
+        left: 900px;
+    }
+
+    .details{
+      position: absolute;
+      width: 800px;
+      height: 3080px;
+      left: 2%;
+    }
+
+    .list-group {
+      width: 300px;
+      display: inline-block;
+      border: solid black 2px;
+    }
+
+    #list2{
+      position: relative;
+      display: inline-block;
+      padding-left: 5px;
+    }
+
+    .list-group-item{
+      font-size: large;
+    }
+
+    .table {
+      border: solid black 2px;
+      width: 200px;
+      position: relative;
+      display: inline-block;
+      left: 10px;
+    }
+
+    th, td {
+      background-color: #CDC6B6 !important;
+    }
+
+    .col {
+      position: relative;
+      top: 2650px;
+      max-width: 290px;
+      max-height: 270px;
+      min-width: 290px;
+      min-height: 270px;
+    }
+
+    button {
+      position: relative;
+      left: 600px;
+    }
+
+    a {
+      text-decoration: none;
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="dashboard">
+    <h2>Logo</h2>
+    <div class="dash_options">
+      <a href="Home.html">Home</a>
+      <a href="Planner.html">Meal Planner</a>
+      <a href="Search.html">Search for Meals</a>
+    </div>
+    <ul class="dropdown">
+      <li>
+        <a>Username</a>
+        <ul class="content">
+          <li><a href="#">Change Username</a></li>
+          <li><a href="#">Delete Account</a></li>
+          <li><a href="Welcome.html">Logout</a></li>
+        </ul>
+      </li>
+    </ul>
+  </div>
+<br>
+<br>
+<br>
+<br>
+<div class="details">
+  <h1 style="text-align: center;">"Filipino Pancit Bihon"</h1>
+<br>
+
+  <p class="start">
+    The most common Filipino noodle dish people often refer to is pancit bihon, a stir-fried noodle dish packed with a medley of vegetables,
+    like cabbage, carrots, and snow peas, and often made with either pork or chicken. 
+  </p>
+    <p class="start">
+    In most Filipino households like mine, pancit symbolized longevity and good fortune, so we often eat it during birthdays and Christmas parties. 
+    When I was growing up I always associated pancit with celebrations, but as I’ve gotten older I’ve started making it a part of my meal rotation. 
+    </p>
+    <p class="start">
+    It’s simple and hearty while not being heavy, which makes it a perfect dish for any season. 
+    </p>
+<br>
+<button type="button" class="btn btn-success"><a href="...">Add it to your Meal Planner</a></button>
+<br>
+<br>
+<br>
+
+<table class="table">
+  <thead>
+    <tr>
+      <th scope="col">Nutrients</th>
+      <th scope="col">Values</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td scope="row">Calories</td>
+      <td>365</td>
+    </tr>
+    <tr>
+      <td scope="row">Fat</td>
+      <td>8.6g (8.05)</td>
+    </tr>
+    <tr>
+      <td scope="row">Saturated</td>
+      <td>1.6 g (8.0%)</td>
+    </tr>
+    <tr>
+      <td scope="row">Carbs</td>
+      <td>43.5 g (14.5%)</td>
+    </tr>
+    <tr>
+      <td scope="row">Fiber</td>
+      <td>5.6 g (22.3%)</td>
+    </tr>
+    <tr>
+      <td scope="row">Sugars</td>
+      <td>7.3 g</td>
+    </tr>
+    <tr>
+      <td scope="row">Protein</td>
+      <td>26.7 g (53.4%)</td>
+    </tr>
+    <tr>
+      <td scope="row">Sodium</td>
+      <td>1240.6 mg (51.7%)</td>
+    </tr>
+   
+  </tbody>
+</table>
+
+<ul class="list-group" style="margin-left: 30px; margin-top: 100px;">
+  <li class="list-group-item">Serving size: 6</li>
+  <li class="list-group-item">Prep Time: 40 Mins</li>
+  <li class="list-group-item">Cooking Time: 30 Mins</li>
+</ul>
+<br>
+<br>
+
+<h3>Tools and Equipment</h3>
+<ul class="list-group">
+  <li class="list-group-item">Large Saucepan</li>
+  <li class="list-group-item">Wok or 12-inch frying pan</li>
+  <li class="list-group-item">Plate</li>
+  <li class="list-group-item">Knife</li>
+  <li class="list-group-item">Cutting board</li>
+</ul>
+
+<div id="list2">
+  <ul class="list-group">
+    <li class="list-group-item">Mixing Bowls</li>
+    <li class="list-group-item">Spatula or tongs</li>
+    <li class="list-group-item">1/2 cup measuring cup</li>
+    <li class="list-group-item">Colander (optional)</li>
+    <li class="list-group-item">-------------------------------------</li>
+</ul>
+</div>
+<br>
+<br>
+<h3>Ingridients List</h3>
+<ul class="list-group" style="width: auto;">
+  <li class="list-group-item">8 ounces dried Golden Bihon Cornstarch Noodles</li>
+  <li class="list-group-item">2 tablespoons toasted sesame oil, plus more as needed</li>
+  <li class="list-group-item">1 pound boneless, skinless chicken breasts, cut into 1/2-inch chunks</li>
+  <li class="list-group-item">1 1/2 teaspoons kosher salt, divided, plus more as needed</li>
+  <li class="list-group-item">1 large yellow onion, diced (about 2 cups)</li>
+  <li class="list-group-item">5 cloves garlic, minced</li>
+  <li class="list-group-item">8 ounces carrots (2 medium or 1 large), peeled and cut into matchsticks (about 1 1/2 cups)</li>
+  <li class="list-group-item">1/4 medium head green cabbage (about 8 ounces), cored and cut into thin shreds (2 to 2 1/2 cups)</li>
+  <li class="list-group-item">6 ounces snow peas, stem ends trimmed</li>
+  <li class="list-group-item">Freshly ground black pepper</li>
+  <li class="list-group-item">1/2 cup soy sauce</li>
+  <li class="list-group-item">2 medium scallions, thinly sliced (about 1/4 cup)</li>
+  <li class="list-group-item">1 medium lime, cut into wedges</li>
+</ul>
+<br>
+<br>
+
+<h3>Instructions</h3>
+<br>
+<p>
+  1. Bring a large saucepan of water to a boil over medium-high heat. Turn off the heat. Add 8 ounces of dried cornstarch noodles and 
+  make sure they are submerged. Let sit until softened, about 5 minutes. Drain.
+</p>
+
+<p>
+  2. Heat 1 tablespoon of the toasted sesame oil in a large wok or 12-inch frying pan on medium-high heat until shimmering. 
+  Add 1 pound boneless, skinless chicken breast chunks and spread into an even layer. Season with 1/2 teaspoon of the kosher salt.
+  Cook undisturbed until browned on the bottom, 3 to 4 minutes. Stir-fry until lightly browned and cooked through, 3 to 5 minutes more. 
+  Transfer to a plate.
+</p>
+
+<p>
+  3. Add the remaining 1 tablespoon toasted sesame oil to the pan. Add 1 diced large yellow onion and 5 minced garlic cloves. 
+  Stir-fry until softened, about 2 minutes. Add 8 ounces peeled and matchstick cut carrots, season with the remaining 1 teaspoon 
+  kosher salt, and stir-fry until crisp-tender, about 2 minutes.
+</p>
+
+<p>
+  4. Add 1/4 medium head shredded green cabbage and stir-fry until slightly wilted, about 2 minutes. Add 6 ounces snow peas and a few 
+  grinds of black pepper, and stir-fry until crisp-tender, about 2 minutes.
+</p>
+
+<p>
+  5. Add the noodles and chicken and any accumulated juices on the plate. Drizzle with 1/2 cup soy sauce and season with a few more 
+  grinds of black pepper. Stir-fry until combined, 1 to 2 minutes.
+</p>
+
+<p>
+  6. Add half of the sliced scallions (about 2 tablespoons) and stir-fry for 1 minute more. Taste and season with more kosher salt and 
+  black pepper as needed. Garnish with the remaining scallions and serve with lime wedges.
+</p>
+<br>
+<br>
+
+<h3 style="margin-left: 20px;">Foods that are similar to this:</h3>
+
+</div>
+
+<div class="image1">
+    <img src="Placeholder6.jpg" width="600" height="400">
+</div>
+
+<div class="image2">
+    <img src="Placeholder4.jfif" width="600" height="400">
+</div>
+
+<br>
+<br>
+<br>
+<br>
+<div class="row row-cols-1 row-cols-md-5 g-5" style="max-width: 1540px;">
+
+  <div class="col" style="margin-left: 60px;">
+    <a href="foodTemplate.html">
+    <div class="card h-100">
+      <img src="E:\Programming\Websites\WebDev\Placeholder2.jfif" width="240" height="120" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Food</h5>
+        <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut.</p>
+      </div>
+    </div>
+  </a>
+  </div>
+
+  <div class="col">
+    <a href="foodTemplate.html">
+    <div class="card h-100">
+      <img src="E:\Programming\Websites\WebDev\Placeholder2.jfif" width="240" height="120" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Food</h5>
+        <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut.</p>
+      </div>
+    </div>
+  </a>
+  </div>
+
+  <div class="col">
+    <a href="foodTemplate.html">
+    <div class="card h-100">
+      <img src="E:\Programming\Websites\WebDev\Placeholder2.jfif" width="240" height="120" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Food</h5>
+        <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut.</p>
+      </div>
+    </div>
+  </a>
+  </div>
+
+  <div class="col">
+    <a href="foodTemplate.html">
+    <div class="card h-100">
+      <img src="E:\Programming\Websites\WebDev\Placeholder2.jfif" width="240" height="120" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Food</h5>
+        <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut.</p>
+      </div>
+    </div>
+  </a>
+  </div>
+
+  <div class="col">
+    <a href="foodTemplate.html">
+    <div class="card h-100">
+      <img src="E:\Programming\Websites\WebDev\Placeholder2.jfif" width="240" height="120" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Food</h5>
+        <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut.</p>
+      </div>
+    </div>
+  </a>
+  </div>
+</div>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
